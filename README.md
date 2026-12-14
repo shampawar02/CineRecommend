@@ -18,7 +18,7 @@ The application also integrates the **Gemini AI API** to provide a conversationa
 ### 1. Movie Recommendations
 
 ![Movie Recommendations](screenshots/Home.png)
-![Movie Recommendations](screenshots/Home2.png)
+![Movie Recommendations](screenshots/Home 2.png)
 
 ### 2. AI Movie Chatbot
 
