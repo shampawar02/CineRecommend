@@ -67,9 +67,8 @@ CineRecommend/
 │
 ├── app.py
 │
-├── model/
-│   ├── movie_list.pkl
-│   └── similarity.pkl
+├── movie_list.pkl
+├── similarity.pkl
 │
 ├── .streamlit/
 │   └── secrets.toml.example
